@@ -1,0 +1,99 @@
+
+    body {
+      color: blue;
+      background-color: aquamarine;
+    }
+
+    /* General reset and base */
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Poppins', sans-serif;
+      background: #f5f8fa;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    /* Section styling */
+    .pricing-section {
+      max-width: 1000px;
+      margin: 60px auto;
+      text-align: center;
+      padding: 20px;
+    }
+
+    .pricing-section h1 {
+      font-size: 2rem;
+      color: #0078d4;
+      margin-bottom: 10px;
+    }
+
+    .inline {
+      color: #666;
+      margin-bottom: 40px;
+      font-size: 1.1rem;
+    }
+
+    /* Grid layout */
+    .pricing-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    /* Price card design */
+    .price-card {
+      background: #fff;
+      border-radius: 14px;
+      padding: 25px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .price-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+    }
+
+    .price-card h2 {
+      color: #0078d4;
+      font-size: 1.3rem;
+      margin-bottom: 10px;
+    }
+
+    .price-card .price {
+      font-size: 1.2rem;
+      font-weight: 600;
+      color: #333;
+      margin-bottom: 15px;
+    }
+
+    .price-card ul {
+      list-style: none;
+    }
+
+    .price-card li {
+      padding: 8px 0;
+      border-bottom: 1px solid #eee;
+      font-size: 0.95rem;
+    }
+
+    .price-card li:last-child {
+      border-bottom: none;
+    }
+
+    /* Responsive tweaks */
+    @media (max-width: 600px) {
+      .price-card {
+        padding: 20px;
+      }
+
+      .pricing-section h1 {
+        font-size: 1.7rem;
+      }
+    }
+ 
